@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Recomendador de Museos",
+    "slug": "recomendador-de-museos",
+    "version": "1.0.0",
+    "scheme": "recomendador-museos",
+    "orientation": "portrait",
+    "icon": "./assets/museum-logo.jpeg",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/museum-logo.jpeg",
+      "resizeMode": "contain",
+      "backgroundColor": "#4AABB3"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.recomendadormuseos.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/museum-logo.jpeg",
+        "backgroundColor": "#4AABB3"
+      },
+      "package": "com.recomendadormuseos.app"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/icon.png"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
